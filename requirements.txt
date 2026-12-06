@@ -1,0 +1,5 @@
+# Runtime uses only the Python standard library. Test dependencies, pinned exactly:
+pytest==8.3.3
+iniconfig==2.0.0
+packaging==24.1
+pluggy==1.5.0

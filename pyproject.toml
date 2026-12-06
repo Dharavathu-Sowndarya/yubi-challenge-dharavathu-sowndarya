@@ -1,0 +1,14 @@
+[project]
+name = "voice-audit"
+version = "1.0.0"
+description = "Policy & safety invariant verification for autonomous voice-agent call transcripts"
+requires-python = ">=3.11"
+dependencies = []  # runtime is pure standard library
+
+[project.optional-dependencies]
+test = ["pytest==8.3.3"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"
