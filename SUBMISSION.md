@@ -1,8 +1,8 @@
 **Submission Header:** Problem 4 – AI Voice Agent Safety & Invariant Verification
 **Candidate Name:** [Dharvathu Sowndarya]
 **Institution & Roll Identifier:** [VIT-AP | 23BCE9895]
-**GitHub Repository Link:** [URL]
-**Target Commit Hash:** [SHA]
+**GitHub Repository Link:** [https://github.com/Dharavathu-Sowndarya/yubi-challenge-dharavathu-sowndarya]
+**Target Commit Hash:** [77b6f7883803e87feb5f025b8f267ff1e1d10d60]
 
 ## 1. Problem Definition
 Voice agents handle ~100k financial-services calls/day; any call can breach regulation (RBI collections code, SEBI claims rules, data protection). Goal: audit **every** call, explain each finding, and *prove* the auditor never loses, double-counts, or silently passes a call.
